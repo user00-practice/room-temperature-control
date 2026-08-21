@@ -11,23 +11,23 @@
 
 ### 1. GitHubからクローンする
 
-1. PyCharmを起動し、開始画面で **「Get from VCS」**（既にプロジェクトを開いている
-   場合は、メニューの `File → New → Project from Version Control...`）を選択する。
+1. PyCharmを起動し、開始画面で **「クローン」**（既にプロジェクトを開いている
+   場合は、メニューの `ファイル → 新規 → バージョン管理からプロジェクト`）を選択する。
 2. 「URL」欄に、講師から指示されたリポジトリのURLを入力する。
 
    ```
    https://github.com/<組織名またはユーザー名>/room-temperature-control.git
    ```
 
-3. 保存先フォルダを確認し、「Clone」をクリックする。
+3. 保存先フォルダを確認し、「クローン」をクリックする。
 4. クローンが完了すると、PyCharmが自動的にこのプロジェクトを開く。
 
 ### 2. Python環境を準備する
 
-1. `File → Settings → Project: room-temperature-control → Python Interpreter` を開く。
-2. 歯車アイコン（Add Interpreter）→「Add Local Interpreter」→「Virtualenv Environment」
-   →「New」を選び、「OK」をクリックする（PyCharmが自動でvenvを作成する）。
-3. PyCharm下部の「Terminal」タブを開き、次のコマンドを実行してライブラリを
+1. `ファイル → 設定 → プロジェクト: room-temperature-control → Python インタープリター` を開く。
+2. 歯車アイコン（インタープリターを追加）→「ローカルインタープリターを追加する」
+   → 環境タイプで「Virtualenv」を選び、「OK」をクリックする（PyCharmが自動でvenvを作成する）。
+3. PyCharm下部の「ターミナル」タブを開き、次のコマンドを実行してライブラリを
    インストールする。
 
    ```bash
@@ -125,3 +125,7 @@ python 04c_disturbance_experiment.py
 「8. 最終課題」を参照）。室温のシミュレーションにはroom_simulator.py（RoomSimulator）
 をそのまま再利用してよい。
 
+## 講師の方へ
+
+TEMPer（USB温度センサー）を使った実演デモは、本リポジトリには含まれていません。
+別リポジトリ（room-temperature-control-instructor）で管理しています。
