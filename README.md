@@ -125,7 +125,3 @@ python 04c_disturbance_experiment.py
 「8. 最終課題」を参照）。室温のシミュレーションにはroom_simulator.py（RoomSimulator）
 をそのまま再利用してよい。
 
-## 講師の方へ
-
-TEMPer（USB温度センサー）を使った実演デモは、本リポジトリには含まれていません。
-別リポジトリ（room-temperature-control-instructor）で管理しています。
